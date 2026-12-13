@@ -1,5 +1,5 @@
 # dQ/dU per-beam mean correction factors
-# Generated  : 2026-12-13 22:08
+# Generated  : 2026-12-13 22:32
 # Source CSV : /Users/raj030/DATA/reffield-average/ref_ws-5815-test1-chanMedian-askapsoft-main-20261208/leakage_master_table.csv
 # Selection  : manifest indices 0–12, excl '24-29'
 # SB_REFs    : 13 contributing observations
