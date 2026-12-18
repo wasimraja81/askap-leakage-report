@@ -1,8 +1,8 @@
 # dQ/dU per-beam mean correction factors
-# Generated  : 2026-12-18 14:52
+# Generated  : 2026-12-18 21:23
 # Source CSV : /Users/raj030/DATA/reffield-average/ref_ws-5778-askapsoft-main-20261208/leakage_master_table.csv
-# Selection  : manifest indices 0–8, excl '24-29'
-# SB_REFs    : 9 contributing observations
+# Selection  : manifest indices 0–9, excl '24-29'
+# SB_REFs    : 10 contributing observations
 # Ref WS     : 5778  (weights.ref_ws, holography SB)
 # Footprint  : closepack36
 # Centre Freq: 920.5 MHz
@@ -622,4 +622,78 @@ REF_2012-28                 5778  closepack36          920.5     0.9000     45.0
 REF_2012-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        33    +0.3460    0.0000    -0.0065    0.0000      1
 REF_2012-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        34    +0.1037    0.0000    -0.0067    0.0000      1
 REF_2012-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        35    -0.1028    0.0000    -0.0141    0.0000      1
+
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        0       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        1       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        2       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        3       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        4       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        5       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        6       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        7       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        8       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal        9       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       10       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       11       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       12       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       13       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       14       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       15       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       16       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       17       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       18       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       19       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       20       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       21       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       22       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       23       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       24       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       25       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       26       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       27       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       28       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       29       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       30       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       31       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       32       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       33       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       34       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  bpcal       35       +nan    0.0000       +nan    0.0000      0
+
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         0       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         1       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         2       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         3       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         4       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         5       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         6       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         7       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         8       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal         9       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        10       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        11       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        12       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        13       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        14       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        15       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        16       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        17       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        18       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        19       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        20       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        21       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        22       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        23       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        24       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        25       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        26       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        27       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        28       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        29       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        30       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        31       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        32       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        33       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        34       +nan    0.0000       +nan    0.0000      0
+REF_2300-28                 5778  closepack36          920.5     0.9000     45.0    -45.0  lcal        35       +nan    0.0000       +nan    0.0000      0
 
